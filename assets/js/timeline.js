@@ -5,20 +5,19 @@
     vi: {
       eyebrow: "Chủ Nhật · 20.12.2026",
       title: "Lịch Trình Ngày Cưới",
-      lede: "Lịch trình chi tiết trong ngày cưới của Phong & Như, từ lúc chuẩn bị buổi sáng đến khi kết thúc tiệc cưới tại Canton House.",
+      lede: "Lịch trình chi tiết trong ngày cưới của Phong & Như, từ nghi lễ buổi sáng đến khi kết thúc tiệc cưới tại Canton House.",
       part: "Phần"
     },
     en: {
       eyebrow: "Sunday · December 20, 2026",
       title: "Wedding Day Timeline",
-      lede: "The full schedule for Phong & Như's wedding day, from getting ready in the morning to the end of the reception at Canton House.",
+      lede: "The full schedule for Phong & Như's wedding day, from the morning ceremonies to the end of the reception at Canton House.",
       part: "Part"
     }
   };
 
   var R = {
     makeup: { vi: "Makeup artist", en: "Makeup artist" },
-    groomTeam: { vi: "Groom team", en: "Groom team" },
     media: { vi: "Media team", en: "Media team" },
     bridesmaids: { vi: "Phụ dâu", en: "Bridesmaids" },
     groomFamily: { vi: "Nhà trai", en: "Groom's family" },
@@ -43,20 +42,9 @@
       vi: "Buổi Sáng", en: "Morning",
       groups: [
         {
-          vi: "Chuẩn Bị", en: "Getting Ready",
-          items: [
-            e("4:00 AM", "Makeup và làm tóc cô dâu", "Bride's hair and makeup", R.makeup),
-            e("6:00 AM", "Chú rể và phụ rể chuẩn bị", "Groom and groomsmen get ready", R.groomTeam),
-            e("6:30 AM", "Photographer & videographer có mặt", "Photographer and videographer arrive", R.media),
-            e("6:45 AM", "Cô dâu mặc áo dài, đeo trang sức", "Bride puts on her áo dài and jewelry", R.bridesmaids),
-            e("6:50 AM", "Tập trung nhà trai, kiểm tra xe", "Groom's family gathers; cars checked", R.groomFamily),
-            e("7:00 AM", "Chụp ảnh cô dâu cùng gia đình", "Photos of the bride with her family", R.media),
-            e("7:00 – 7:15 AM", "Nhà trai xuất phát đến nhà gái", "Groom's family leaves for the bride's home", R.procession)
-          ]
-        },
-        {
           vi: "Lễ Vu Quy · Nhà Gái", en: "Bride's Ceremony (Lễ Vu Quy) · Bride's Home",
           items: [
+            e("7:00 – 7:15 AM", "Nhà trai xuất phát đến nhà gái", "Groom's family leaves for the bride's home", R.procession),
             e("7:30 – 7:45 AM", "Nhà trai đến, tập trung trước cổng", "Groom's family arrives and gathers at the gate", R.bothFamilies),
             e("8:00 AM", "Đại diện nhà trai xin phép đón dâu", "Groom's family representative asks to receive the bride", R.groomRep),
             e("8:05 AM", "Đại diện hai gia đình phát biểu", "Speeches from both families' representatives", R.bothFamilies),
