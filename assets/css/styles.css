@@ -464,3 +464,32 @@ table.data tr:hover td{ background: var(--ivory); }
 /* full portrait on the backdrop — 2:3 box so it never crops */
 .page-hero img{ display:block; margin: 1.6rem auto 0; width: min(100%, 440px); aspect-ratio: 2/3; object-fit: cover;
   border-radius: 14px; box-shadow: var(--shadow-md); border:1px solid var(--line); }
+
+/* ============================================================
+   WEDDING DAY TIMELINE (bilingual)
+   ============================================================ */
+.lang-switch{ display:inline-flex; border:1px solid var(--green); border-radius:999px; padding:3px; background:#fff; }
+.lang-switch button{ border:0; background:transparent; color:var(--green); font-family:var(--sans); font-size:.74rem; letter-spacing:.16em; text-transform:uppercase; padding:.55rem 1.1rem; border-radius:999px; transition:background .25s var(--ease), color .25s var(--ease); }
+.lang-switch button[aria-pressed="true"]{ background:var(--green); color:#fff; }
+.lang-switch button:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
+.dt-section{ padding-top: clamp(2.6rem,6vw,4rem); }
+.dt-part + .dt-part{ margin-top: clamp(2.8rem,6vw,4rem); }
+.dt-part-head{ border-bottom:1px solid var(--gold); padding-bottom:.6rem; margin-bottom:1.4rem; }
+.dt-part-num{ font-family:var(--sans); font-size:.72rem; letter-spacing:.32em; text-transform:uppercase; color:var(--gold); }
+.dt-part-title{ font-family:var(--serif); font-size:clamp(1.8rem,4.4vw,2.6rem); margin:.2em 0 0; }
+.dt-group{ background:#fff; border:1px solid var(--line); border-radius:var(--radius-lg); box-shadow:var(--shadow-sm); overflow:hidden; }
+.dt-group + .dt-group{ margin-top:1.4rem; }
+.dt-group-title{ background:var(--green-deep); color:#fff; font-family:var(--sans); font-size:.8rem; font-weight:500; letter-spacing:.2em; text-transform:uppercase; margin:0; padding:.9rem 1.4rem; }
+.dt-list{ list-style:none; margin:0; padding:0; }
+.dt-row{ display:grid; grid-template-columns:150px 1fr auto; gap:1rem; align-items:baseline; padding:.75rem 1.4rem; border-top:1px solid var(--ivory-deep); }
+.dt-row:first-child{ border-top:0; }
+.dt-row:nth-child(even){ background:var(--ivory); }
+.dt-time{ font-family:var(--serif); font-weight:600; font-size:1.08rem; color:var(--green-ink); font-variant-numeric:tabular-nums; }
+.dt-what{ color:var(--ink); }
+.dt-who{ font-size:.82rem; color:var(--muted); text-align:right; }
+.dt-note{ margin:0; padding:.9rem 1.4rem; border-top:1px dashed var(--line); background:var(--champagne-soft); font-size:.9rem; color:var(--muted); font-style:italic; }
+@media (max-width:640px){
+  .dt-row{ grid-template-columns:1fr; gap:.15rem; padding:.8rem 1.1rem; }
+  .dt-who{ text-align:left; }
+  .dt-group-title, .dt-note{ padding-inline:1.1rem; }
+}
