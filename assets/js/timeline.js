@@ -131,7 +131,6 @@
             e("8:15 PM", "Cô dâu thay váy tiệc", "Bride changes into her reception dress", R.bridesmaids),
             e("8:25 – 9:15 PM", "Đi từng bàn cảm ơn, chụp ảnh cùng khách", "Table visits to thank guests and take photos", R.couple),
             e("9:15 PM", "Wedding Games", "Wedding games", R.mc),
-            e("9:35 PM", "Tung hoa cưới", "Bouquet toss", R.couple),
             e("9:45 PM", "After Party: văn nghệ, karaoke, dancing", "After party: performances, karaoke, and dancing", R.mcdj),
             e("10:20 PM", "Chụp ảnh cuối, cảm ơn và tiễn khách", "Final photos, thank-yous, and farewell to guests", R.weddingTeam),
             e("10:30 PM", "Kết thúc tiệc cưới", "Reception ends", R.weddingTeam)
