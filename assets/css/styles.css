@@ -146,7 +146,7 @@ section { padding: clamp(4rem, 9vw, 7.5rem) 0; position: relative; }
 .nav:not(.scrolled) .brand, .nav:not(.scrolled) .nav-links a, .nav:not(.scrolled) .nav-toggle span { color:#fff; }
 .nav:not(.scrolled).light .brand, .nav:not(.scrolled).light .nav-links a { color: var(--green-ink); }
 .nav-links { display:flex; align-items:center; gap: 2rem; list-style:none; margin:0; padding:0; }
-.nav-links a { font-family: var(--sans); font-size:.74rem; letter-spacing:.18em; text-transform:uppercase; color: var(--green-ink); position:relative; }
+.nav-links a { font-family: var(--sans); font-size:.74rem; letter-spacing:.18em; text-transform:uppercase; color: var(--green-ink); position:relative; white-space:nowrap; }
 .nav-links a::after { content:""; position:absolute; left:0; bottom:-6px; height:1px; width:0; background: var(--gold); transition:width .3s var(--ease); }
 .nav-links a:hover::after, .nav-links a.active::after { width:100%; }
 .nav-links a.active { color: var(--gold); }
@@ -158,6 +158,7 @@ body.menu-open .nav-toggle span:nth-child(1){ top:12px; transform:rotate(45deg);
 body.menu-open .nav-toggle span:nth-child(2){ opacity:0; }
 body.menu-open .nav-toggle span:nth-child(3){ top:12px; transform:rotate(-45deg); }
 
+@media (min-width: 901px) and (max-width: 1060px){ .nav-links{ gap: 1.15rem; } .nav-links a{ letter-spacing:.1em; } }
 @media (max-width: 900px){
   .nav-toggle{ display:block; z-index:120; }
   .nav-links{
