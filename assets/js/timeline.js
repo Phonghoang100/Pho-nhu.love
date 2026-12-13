@@ -6,13 +6,15 @@
       eyebrow: "Chủ Nhật · 20.12.2026",
       title: "Lịch Trình Ngày Cưới",
       lede: "Lịch trình chi tiết trong ngày cưới của Phong & Như, từ nghi lễ buổi sáng đến khi kết thúc tiệc cưới tại Canton House.",
-      part: "Phần"
+      part: "Phần",
+      directions: "Chỉ đường"
     },
     en: {
       eyebrow: "Sunday · December 20, 2026",
       title: "Wedding Day Timeline",
       lede: "The full schedule for Phong & Như's wedding day, from the morning ceremonies to the end of the reception at Canton House.",
-      part: "Part"
+      part: "Part",
+      directions: "Directions"
     }
   };
 
@@ -43,6 +45,7 @@
       groups: [
         {
           vi: "Lễ Vu Quy · Nhà Gái", en: "Bride's Ceremony (Lễ Vu Quy) · Bride's Home",
+          place: "Bride Tea Ceremony",
           items: [
             e("7:00 – 7:15 AM", "Nhà trai xuất phát đến nhà gái", "Groom's family leaves for the bride's home", R.procession),
             e("7:30 – 7:45 AM", "Nhà trai đến, tập trung trước cổng", "Groom's family arrives and gathers at the gate", R.bothFamilies),
@@ -68,6 +71,7 @@
       groups: [
         {
           vi: "Lễ Tân Hôn · Nhà Trai", en: "Groom's Ceremony (Lễ Tân Hôn) · Groom's Home",
+          place: "Groom Tea Ceremony",
           items: [
             e("9:20 AM", "Cô dâu về đến nhà trai", "Bride arrives at the groom's home", R.procession),
             e("9:25 AM", "Gia đình nhà trai đón cô dâu", "Groom's family welcomes the bride", R.groomFamily),
@@ -174,6 +178,17 @@
       part.groups.forEach(function (g) {
         var card = el("div", "dt-group");
         card.appendChild(el("h3", "dt-group-title", g[lang]));
+        // Address and map link come from the schedule in config.js
+        var place = ((window.WEDDING || {}).schedule || []).filter(function (s) { return s.title === g.place; })[0];
+        if (place) {
+          var where = el("p", "dt-place", place.address + " · ");
+          var map = el("a", "maplink", ui.directions + " →");
+          map.href = place.maps;
+          map.target = "_blank";
+          map.rel = "noopener";
+          where.appendChild(map);
+          card.appendChild(where);
+        }
         var list = el("ol", "dt-list");
         g.items.forEach(function (it) {
           var li = el("li", "dt-row");
