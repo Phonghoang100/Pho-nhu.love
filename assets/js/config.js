@@ -35,42 +35,42 @@ window.WEDDING = {
   /* ---- Schedule (day-of timeline) ---- */
   schedule: [
     {
-      time: "7:00 – 8:30 AM", start: "07:00", end: "08:30",
+      time: "7:00 – 8:50 AM", start: "07:00", end: "08:50",
       title: "Bride Tea Ceremony",
       address: "2450 Bretdale Rd, Duluth, GA 30096",
       maps: "https://www.google.com/maps/search/?api=1&query=2450+Bretdale+Rd+Duluth+GA+30096",
       note: ""
     },
     {
-      time: "8:30 – 9:00 AM", start: "08:30", end: "09:00",
+      time: "8:50 – 9:20 AM", start: "08:50", end: "09:20",
       title: "Travel",
       address: "Duluth → Lawrenceville",
       maps: "https://www.google.com/maps/dir/2450+Bretdale+Rd+Duluth+GA+30096/1351+Arlene+Valley+Ln+Lawrenceville+GA+30043",
-      note: "Approximately a 25-minute drive between homes."
+      note: "Approximately a 30-minute drive between homes."
     },
     {
-      time: "9:00 AM – 12:00 PM", start: "09:00", end: "12:00",
+      time: "9:20 – 11:00 AM", start: "09:20", end: "11:00",
       title: "Groom Tea Ceremony",
       address: "1351 Arlene Valley Ln, Lawrenceville, GA 30043",
       maps: "https://www.google.com/maps/search/?api=1&query=1351+Arlene+Valley+Ln+Lawrenceville+GA+30043",
       note: ""
     },
     {
-      time: "12:00 – 5:00 PM", start: "12:00", end: "17:00",
+      time: "11:00 AM – 6:00 PM", start: "11:00", end: "18:00",
       title: "Free Time",
       address: "",
       maps: "",
       note: "Guests may relax at the groom's house or return home to prepare for the reception."
     },
     {
-      time: "6:00 – 11:00 PM", start: "18:00", end: "23:00",
+      time: "6:00 – 10:20 PM", start: "18:00", end: "22:20",
       title: "Wedding Reception",
       address: "Canton House · 2255 Pleasant Hill Rd, Duluth, GA 30096",
       maps: "https://www.google.com/maps/search/?api=1&query=Canton+House+2255+Pleasant+Hill+Rd+Duluth+GA+30096",
       note: "Dinner, toasts, and dancing."
     },
     {
-      time: "11:00 PM – 12:00 AM", start: "23:00", end: "23:59",
+      time: "10:20 – 10:30 PM", start: "22:20", end: "22:30",
       title: "Farewell",
       address: "Canton House · 2255 Pleasant Hill Rd, Duluth, GA 30096",
       maps: "https://www.google.com/maps/search/?api=1&query=Canton+House+2255+Pleasant+Hill+Rd+Duluth+GA+30096",
